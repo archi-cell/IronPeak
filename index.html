@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONPEAK — Forge Your Peak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Viaoda+Libre&family=Imprima&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="grain"></div>
+    <div id="cur"></div>
+    <div id="cur-ring"></div>
+
+    <div id="scroll-container">
+        <div id="sticky-scene">
+
+            <!-- LAYER: WORLD BG -->
+            <div class="layer" id="layer-world">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80" alt="Gym interior">
+            </div>
+
+            <!-- LAYER: PORTAL (zooms through) -->
+            <div class="layer" id="layer-portal">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1920&q=80" alt="Iron forge">
+            </div>
+
+            <!-- LAYER: CURTAIN LEFT -->
+            <div class="layer" id="layer-curtain-l">
+                <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=960&q=85" alt="Curtain left">
+            </div>
+
+            <!-- LAYER: CURTAIN RIGHT -->
+            <div class="layer" id="layer-curtain-r">
+                <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=960&q=85" alt="Curtain right">
+            </div>
+
+            <!-- NAV -->
+            <nav>
+                <!-- Desktop -->
+                <ul class="nav-links">
+                    <li><a href="#">Training</a></li>
+                    <li><a href="#">Coaches</a></li>
+                    <li><a href="#">Programs</a></li>
+                </ul>
+                <!-- Mobile left -->
+                <a href="#" class="nav-mobile-left">Explore</a>
+
+                <div class="nav-center">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 2l2.09 6.42H23l-5.45 3.96 2.09 6.42L14 14.84l-5.64 4.1 2.09-6.42L5 8.42h6.91z"
+                            stroke="#c8aa6e" stroke-width="1.2" fill="none" />
+                        <circle cx="14" cy="14" r="2" fill="#c8aa6e" opacity=".7" />
+                    </svg>
+                </div>
+
+                <ul class="nav-right">
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Stories</a></li>
+                    <li><a href="#">Join Now</a></li>
+                </ul>
+                <!-- Mobile right -->
+                <a href="#" class="nav-mobile-right">Connect</a>
+            </nav>
+
+            <!-- SCENE 1: HERO -->
+            <div id="scene1">
+                <div class="hero-left has-entry-transition" id="hero-text" style="opacity:0;transform:translateY(20px)">
+                    <h1 class="hero-title">FALL <span class="divider-char">›</span> INTO<br>IRONPEAK</h1>
+                    <p class="hero-sub">Where elite performance meets unrivalled precision. A sanctuary for those who
+                        demand the absolute pinnacle of fitness excellence.</p>
+
+                    <!-- Mobile single card -->
+                    <div class="card-mobile" style="margin-top:24px;display:flex;justify-content:center">
+                        <div class="card-container" style="width:180px;height:180px">
+                            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80"
+                                alt="Reel">
+                            <div class="card-overlay"></div>
+                            <div class="card-bottom">
+                                <div class="play-btn"><svg width="10" height="12" viewBox="0 0 10 12" fill="#0a0608">
+                                        <polygon points="0,0 10,6 0,12" />
+                                    </svg></div>
+                                <span class="card-label">View Reel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tablet 3-card row -->
+                <div class="tablet-cards has-entry-transition" id="tablet-cards"
+                    style="opacity:0;transform:translateY(20px);flex-direction:row;gap:14px;margin-top:28px;justify-content:center">
+                    <div class="card-container">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Reel">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom">
+                            <div class="play-btn"><svg width="10" height="12" viewBox="0 0 10 12" fill="#0a0608">
+                                    <polygon points="0,0 10,6 0,12" />
+                                </svg></div>
+                            <span class="card-label">View Reel</span>
+                        </div>
+                    </div>
+                    <div class="card-container patron-card">
+                        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&q=80"
+                            alt="Members">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom"
+                            style="flex-direction:column;align-items:flex-start;gap:2px;backdrop-filter:blur(6px)">
+                            <div class="patron-num">12K+</div>
+                            <div class="patron-label">Elite Members</div>
+                        </div>
+                    </div>
+                    <div class="card-container">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80"
+                            alt="Training">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom">
+                            <div class="play-btn"><svg width="10" height="12" viewBox="0 0 10 12" fill="#0a0608">
+                                    <polygon points="0,0 10,6 0,12" />
+                                </svg></div>
+                            <span class="card-label">View Reel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop 3-card panel (right) -->
+                <div class="hero-right-cards has-entry-transition" id="hero-cards"
+                    style="opacity:0;transform:translateY(20px)">
+                    <div class="card-container">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Reel">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom">
+                            <div class="play-btn"><svg width="10" height="12" viewBox="0 0 10 12" fill="#0a0608">
+                                    <polygon points="0,0 10,6 0,12" />
+                                </svg></div>
+                            <span class="card-label">View Reel</span>
+                        </div>
+                    </div>
+                    <div class="card-container patron-card">
+                        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=400&q=80"
+                            alt="Members">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom"
+                            style="flex-direction:column;align-items:flex-start;gap:2px;backdrop-filter:blur(6px)">
+                            <div class="patron-num">12K+</div>
+                            <div class="patron-label">Elite Members</div>
+                        </div>
+                    </div>
+                    <div class="card-container">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80"
+                            alt="Training">
+                        <div class="card-overlay"></div>
+                        <div class="card-bottom">
+                            <div class="play-btn"><svg width="10" height="12" viewBox="0 0 10 12" fill="#0a0608">
+                                    <polygon points="0,0 10,6 0,12" />
+                                </svg></div>
+                            <span class="card-label">View Reel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider dots -->
+                <div class="slider-dots">
+                    <div class="dot active"></div>
+                    <div class="dot inactive"></div>
+                    <div class="dot inactive"></div>
+                    <div class="dot inactive"></div>
+                </div>
+
+                <!-- Scroll cue -->
+                <div class="scroll-cue">
+                    <span class="scroll-cue-text">Descend</span>
+                    <div class="scroll-cue-icon">
+                        <svg width="14" height="8" viewBox="0 0 14 8" fill="none">
+                            <polyline points="1,1 7,7 13,1" stroke="rgba(255,255,255,.7)" stroke-width="1.4"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SCENE 2: FORGE BEYOND -->
+            <div id="scene2" style="opacity:0">
+                <div class="cta-inner">
+                    <h2 class="cta-heading">FORGE <span class="gold">BEYOND</span><br>THE LIMIT</h2>
+                    <p class="cta-para">Singular journeys to astonishing peaks, shaped for those who seek strength
+                        beyond the ordinary and the known.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn-primary">Claim Your Membership →</a>
+                        <a href="#" class="btn-ghost">Meet Our Coaches</a>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /sticky-scene -->
+    </div><!-- /scroll-container -->
+
+
+    <!-- ══════════════════════════════════════════════════════
+         ANIMATED STATISTICS
+    ══════════════════════════════════════════════════════ -->
+    <section id="stats-section" class="ip-section">
+        <div class="stat-cell reveal">
+            <span class="stat-num"><span class="counter" data-target="12">0</span><span
+                    class="stat-suffix">K+</span></span>
+            <span class="stat-desc">Elite Members Worldwide</span>
+            <div class="stat-bar"></div>
+        </div>
+        <div class="stat-cell reveal" style="transition-delay:.1s">
+            <span class="stat-num"><span class="counter" data-target="98">0</span><span
+                    class="stat-suffix">%</span></span>
+            <span class="stat-desc">Member Retention Rate</span>
+            <div class="stat-bar"></div>
+        </div>
+        <div class="stat-cell reveal" style="transition-delay:.2s">
+            <span class="stat-num"><span class="counter" data-target="340">0</span><span
+                    class="stat-suffix">+</span></span>
+            <span class="stat-desc">Classes Per Month</span>
+            <div class="stat-bar"></div>
+        </div>
+        <div class="stat-cell reveal" style="transition-delay:.3s">
+            <span class="stat-num"><span class="counter" data-target="48">0</span><span
+                    class="stat-suffix"></span></span>
+            <span class="stat-desc">World-Class Coaches</span>
+            <div class="stat-bar"></div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         WORKOUT PLANS
+    ══════════════════════════════════════════════════════ -->
+    <section id="plans-section" class="ip-section">
+        <div class="plans-header reveal">
+            <div>
+                <span class="ip-label">Training Systems</span>
+                <h2 class="ip-h2">FORGE YOUR<br><span class="gold">PROGRAMME</span></h2>
+            </div>
+            <p
+                style="font-family:'Imprima',sans-serif;font-size:14px;color:rgba(255,255,255,.45);max-width:280px;line-height:1.8;text-align:right">
+                Science-backed protocols engineered for athletes who refuse to compromise.
+            </p>
+        </div>
+
+        <div class="plans-grid">
+            <div class="plan-card reveal">
+                <div class="plan-tag">Foundation</div>
+                <div class="plan-name">Iron<br>Genesis</div>
+                <p class="plan-desc">Build unshakeable base strength and movement patterns that forge the architecture
+                    of a peak physique.</p>
+                <div class="plan-meta">
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">4×</span>
+                        <span class="plan-meta-key">Weekly</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">60<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">min</span></span>
+                        <span class="plan-meta-key">Per Session</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">12<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">wk</span></span>
+                        <span class="plan-meta-key">Duration</span>
+                    </div>
+                </div>
+                <ul class="plan-exercises">
+                    <li>Compound Barbell Lifts</li>
+                    <li>Functional Movement Drills</li>
+                    <li>Progressive Overload Protocol</li>
+                    <li>Core Architecture Training</li>
+                </ul>
+            </div>
+
+            <div class="plan-card featured reveal" style="transition-delay:.1s">
+                <div class="plan-tag">Signature</div>
+                <div class="plan-name">Peak<br>Protocol</div>
+                <p class="plan-desc">Our most sought-after system. Fusing hypertrophy, power, and conditioning into one
+                    relentless pursuit of excellence.</p>
+                <div class="plan-meta">
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">6×</span>
+                        <span class="plan-meta-key">Weekly</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">75<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">min</span></span>
+                        <span class="plan-meta-key">Per Session</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">16<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">wk</span></span>
+                        <span class="plan-meta-key">Duration</span>
+                    </div>
+                </div>
+                <ul class="plan-exercises">
+                    <li>Olympic Weightlifting</li>
+                    <li>HIIT Metabolic Conditioning</li>
+                    <li>Hypertrophy Block Training</li>
+                    <li>Active Recovery Protocols</li>
+                    <li>Nutrition Periodisation</li>
+                </ul>
+            </div>
+
+            <div class="plan-card reveal" style="transition-delay:.2s">
+                <div class="plan-tag">Elite</div>
+                <div class="plan-name">Apex<br>Force</div>
+                <p class="plan-desc">Reserved for those already near the summit. Precision-engineered for competitive
+                    athletes and high performers.</p>
+                <div class="plan-meta">
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">6×</span>
+                        <span class="plan-meta-key">Weekly</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">90<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">min</span></span>
+                        <span class="plan-meta-key">Per Session</span>
+                    </div>
+                    <div class="plan-meta-item">
+                        <span class="plan-meta-val">24<span
+                                style="font-size:.6em;color:rgba(255,255,255,.4)">wk</span></span>
+                        <span class="plan-meta-key">Duration</span>
+                    </div>
+                </div>
+                <ul class="plan-exercises">
+                    <li>Powerlifting Specialisation</li>
+                    <li>Plyometric Power Training</li>
+                    <li>Sport-Specific Conditioning</li>
+                    <li>Biometric Performance Tracking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         TRAINER CARDS
+    ══════════════════════════════════════════════════════ -->
+    <section id="trainers-section" class="ip-section">
+        <div class="trainers-header reveal">
+            <span class="ip-label">The Architects</span>
+            <h2 class="ip-h2">MEET YOUR<br><span class="gold">COACHES</span></h2>
+            <div class="ip-rule"></div>
+        </div>
+
+        <div class="trainers-track-wrap">
+            <div class="trainers-track" id="trainers-track">
+                <!-- Coach 1 -->
+                <div class="trainer-card">
+                    <img class="trainer-img"
+                        src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=600&q=80"
+                        alt="Coach Marcus">
+                    <div class="trainer-overlay"></div>
+                    <div class="trainer-info">
+                        <div class="trainer-spec">Strength & Powerlifting</div>
+                        <div class="trainer-name">Marcus Cole</div>
+                        <div class="trainer-stats">
+                            <div class="trainer-stat"><strong>9yr</strong>coaching</div>
+                            <div class="trainer-stat"><strong>420+</strong>athletes</div>
+                        </div>
+                    </div>
+                    <div class="trainer-hover-panel">
+                        <div class="trainer-hover-quote">"Strength is never a weakness. Fear is."</div>
+                        <a href="#" class="trainer-hover-btn">Book Session</a>
+                    </div>
+                </div>
+                <!-- Coach 2 -->
+                <div class="trainer-card">
+                    <img class="trainer-img"
+                        src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80" alt="Coach Zara">
+                    <div class="trainer-overlay"></div>
+                    <div class="trainer-info">
+                        <div class="trainer-spec">Metabolic Conditioning</div>
+                        <div class="trainer-name">Zara Voss</div>
+                        <div class="trainer-stats">
+                            <div class="trainer-stat"><strong>7yr</strong>coaching</div>
+                            <div class="trainer-stat"><strong>380+</strong>athletes</div>
+                        </div>
+                    </div>
+                    <div class="trainer-hover-panel">
+                        <div class="trainer-hover-quote">"The body achieves what the mind believes."</div>
+                        <a href="#" class="trainer-hover-btn">Book Session</a>
+                    </div>
+                </div>
+                <!-- Coach 3 -->
+                <div class="trainer-card">
+                    <img class="trainer-img"
+                        src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&q=80" alt="Coach Damon">
+                    <div class="trainer-overlay"></div>
+                    <div class="trainer-info">
+                        <div class="trainer-spec">Olympic Lifting</div>
+                        <div class="trainer-name">Damon Reid</div>
+                        <div class="trainer-stats">
+                            <div class="trainer-stat"><strong>12yr</strong>coaching</div>
+                            <div class="trainer-stat"><strong>560+</strong>athletes</div>
+                        </div>
+                    </div>
+                    <div class="trainer-hover-panel">
+                        <div class="trainer-hover-quote">"Precision separates good from legendary."</div>
+                        <a href="#" class="trainer-hover-btn">Book Session</a>
+                    </div>
+                </div>
+                <!-- Coach 4 -->
+                <div class="trainer-card">
+                    <img class="trainer-img"
+                        src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=600&q=80" alt="Coach Isla">
+                    <div class="trainer-overlay"></div>
+                    <div class="trainer-info">
+                        <div class="trainer-spec">Functional Movement</div>
+                        <div class="trainer-name">Isla Crane</div>
+                        <div class="trainer-stats">
+                            <div class="trainer-stat"><strong>6yr</strong>coaching</div>
+                            <div class="trainer-stat"><strong>290+</strong>athletes</div>
+                        </div>
+                    </div>
+                    <div class="trainer-hover-panel">
+                        <div class="trainer-hover-quote">"Move well. Move hard. Move often."</div>
+                        <a href="#" class="trainer-hover-btn">Book Session</a>
+                    </div>
+                </div>
+                <!-- Coach 5 -->
+                <div class="trainer-card">
+                    <img class="trainer-img"
+                        src="https://images.unsplash.com/photo-1584863231364-2edc166de576?w=600&q=80" alt="Coach Kai">
+                    <div class="trainer-overlay"></div>
+                    <div class="trainer-info">
+                        <div class="trainer-spec">HIIT & Endurance</div>
+                        <div class="trainer-name">Kai Torres</div>
+                        <div class="trainer-stats">
+                            <div class="trainer-stat"><strong>8yr</strong>coaching</div>
+                            <div class="trainer-stat"><strong>310+</strong>athletes</div>
+                        </div>
+                    </div>
+                    <div class="trainer-hover-panel">
+                        <div class="trainer-hover-quote">"Limits exist only in the untested mind."</div>
+                        <a href="#" class="trainer-hover-btn">Book Session</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trainers-nav">
+            <button class="trainers-nav-btn" id="trainers-prev" aria-label="Previous">
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
+                    <polyline points="15,5 1,5" stroke="rgba(200,170,110,.8)" stroke-width="1.4"
+                        stroke-linecap="round" />
+                    <polyline points="6,1 1,5 6,9" stroke="rgba(200,170,110,.8)" stroke-width="1.4"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="trainers-nav-btn" id="trainers-next" aria-label="Next">
+                <svg width="16" height="10" viewBox="0 0 16 10" fill="none">
+                    <polyline points="1,5 15,5" stroke="rgba(200,170,110,.8)" stroke-width="1.4"
+                        stroke-linecap="round" />
+                    <polyline points="10,1 15,5 10,9" stroke="rgba(200,170,110,.8)" stroke-width="1.4"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         TRANSFORMATION GALLERY
+    ══════════════════════════════════════════════════════ -->
+    <section id="gallery-section" class="ip-section">
+        <div class="gallery-header reveal">
+            <div>
+                <span class="ip-label">Proof of Peak</span>
+                <h2 class="ip-h2">TRANSFORMATION<br><span class="gold">GALLERY</span></h2>
+            </div>
+            <a href="#"
+                style="font-family:'Imprima',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#c8aa6e;text-decoration:none;border-bottom:1px solid rgba(200,170,110,.3);padding-bottom:4px">
+                View All Stories →
+            </a>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item tall">
+                <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?w=800&q=80"
+                    alt="Transformation 1">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">+28kg Muscle · 14 Months</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1581009137042-c552e485697a?w=600&q=80"
+                    alt="Transformation 2">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">Apex Force Programme</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?w=600&q=80" alt="Transformation 3">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">Peak Protocol · 16wk</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a?w=600&q=80"
+                    alt="Transformation 4">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">Iron Genesis Foundation</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80"
+                    alt="Transformation 5">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">−22kg · 6 Months</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1583454155184-870a1f63aebc?w=600&q=80"
+                    alt="Transformation 6">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">Competition Ready</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80"
+                    alt="Transformation 7">
+                <div class="gallery-overlay"></div>
+                <div class="gallery-tag">Elite Member · 2yr</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         PRICING PLANS
+    ══════════════════════════════════════════════════════ -->
+    <section id="pricing-section" class="ip-section">
+        <div class="pricing-header reveal">
+            <span class="ip-label">Investment in Excellence</span>
+            <h2 class="ip-h2" style="text-align:center">CHOOSE YOUR<br><span class="gold">LEVEL</span></h2>
+        </div>
+
+        <div style="display:flex;justify-content:center">
+            <div class="pricing-toggle">
+                <div class="toggle-slider left" id="toggle-slider"></div>
+                <div class="toggle-opt active" id="tog-monthly" onclick="setToggle('monthly')">Monthly</div>
+                <div class="toggle-opt" id="tog-annual" onclick="setToggle('annual')">Annual · Save 20%</div>
+            </div>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Starter -->
+            <div class="pricing-card reveal">
+                <div class="price-tier">Initiate</div>
+                <div class="price-amount"><span class="price-currency">₹</span><span class="price-val"
+                        data-monthly="2999" data-annual="2399">2999</span></div>
+                <div class="price-period">per month</div>
+                <ul class="price-features">
+                    <li>Full Gym Floor Access</li>
+                    <li>2 Group Classes / Week</li>
+                    <li>Locker & Shower Facilities</li>
+                    <li>IRONPEAK App Access</li>
+                    <li class="off">Personal Coach Assignment</li>
+                    <li class="off">Nutrition Consultation</li>
+                    <li class="off">Recovery Lounge Access</li>
+                </ul>
+                <a href="#" class="price-cta outline">Begin Training</a>
+            </div>
+
+            <!-- Featured -->
+            <div class="pricing-card featured reveal" style="transition-delay:.1s">
+                <div class="price-tier">Peak</div>
+                <div class="price-amount"><span class="price-currency">₹</span><span class="price-val"
+                        data-monthly="5999" data-annual="4799">5999</span></div>
+                <div class="price-period">per month</div>
+                <ul class="price-features">
+                    <li>Unlimited Gym Access 24/7</li>
+                    <li>Unlimited Group Classes</li>
+                    <li>4 PT Sessions / Month</li>
+                    <li>Personal Coach Assignment</li>
+                    <li>Nutrition Consultation</li>
+                    <li>IRONPEAK App — All Features</li>
+                    <li class="off">Recovery Lounge Access</li>
+                </ul>
+                <a href="#" class="price-cta solid">Claim Peak Membership →</a>
+            </div>
+
+            <!-- Elite -->
+            <div class="pricing-card reveal" style="transition-delay:.2s">
+                <div class="price-tier">Apex</div>
+                <div class="price-amount"><span class="price-currency">₹</span><span class="price-val"
+                        data-monthly="9999" data-annual="7999">9999</span></div>
+                <div class="price-period">per month</div>
+                <ul class="price-features">
+                    <li>All Peak Benefits</li>
+                    <li>Unlimited PT Sessions</li>
+                    <li>Recovery Lounge Access</li>
+                    <li>Biometric Performance Testing</li>
+                    <li>Personalised Nutrition Plan</li>
+                    <li>Priority Class Booking</li>
+                    <li>Exclusive Member Events</li>
+                </ul>
+                <a href="#" class="price-cta outline">Join Apex Elite</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         TESTIMONIALS
+    ══════════════════════════════════════════════════════ -->
+    <section id="testimonials-section" class="ip-section">
+        <div class="testimonials-header reveal">
+            <span class="ip-label">Member Stories</span>
+            <h2 class="ip-h2">FORGED BY<br><span class="gold">RESULTS</span></h2>
+            <div class="ip-rule"></div>
+        </div>
+
+        <div class="testimonials-grid reveal">
+            <!-- Featured testimonial -->
+            <div class="testimonial-featured">
+                <div class="testimonial-stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="testimonial-quote">
+                    "IRONPEAK didn't just change my physique — it rewired how I think about limits. Six months with
+                    Coach Damon and I'm lifting numbers I used to only dream about. This isn't a gym. It's a forge."
+                </p>
+                <div class="testimonial-author">
+                    <img class="testimonial-avatar"
+                        src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="Arjun S">
+                    <div>
+                        <div class="testimonial-name">Arjun Sharma</div>
+                        <div class="testimonial-role">Peak Protocol Member · 18 Months</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stack of mini testimonials -->
+            <div class="testimonials-stack">
+                <div class="testimonial-mini">
+                    <div class="testimonial-stars" style="margin-bottom:16px">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-quote">
+                        "Lost 18kg in five months without losing a single rep. Zara's programming is unreal."
+                    </p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar"
+                            src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Priya">
+                        <div>
+                            <div class="testimonial-name" style="font-size:15px">Priya Mehta</div>
+                            <div class="testimonial-role">Metabolic Conditioning · 5 Months</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-mini">
+                    <div class="testimonial-stars" style="margin-bottom:16px">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-quote">
+                        "Every session feels like a campaign. The coaches hold you to a standard you didn't know you
+                        had."
+                    </p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar"
+                            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="Vikram">
+                        <div>
+                            <div class="testimonial-name" style="font-size:15px">Vikram Nair</div>
+                            <div class="testimonial-role">Apex Force Member · 2 Years</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-mini">
+                    <div class="testimonial-stars" style="margin-bottom:16px">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-quote">
+                        "The facility is incredible but it's the people and the culture that makes IRONPEAK
+                        irreplaceable."
+                    </p>
+                    <div class="testimonial-author">
+                        <img class="testimonial-avatar"
+                            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt="Riya">
+                        <div>
+                            <div class="testimonial-name" style="font-size:15px">Riya Kapoor</div>
+                            <div class="testimonial-role">Iron Genesis · 8 Months</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonials-dots">
+            <div class="t-dot active"></div>
+            <div class="t-dot"></div>
+            <div class="t-dot"></div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         NIKE-STYLE MARQUEE STRIP
+    ══════════════════════════════════════════════════════ -->
+    <div class="nike-strip">
+        <div class="nike-strip-inner" id="marquee-inner"></div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         MEMBERSHIP CTA
+    ══════════════════════════════════════════════════════ -->
+    <section id="membership-cta">
+        <div class="membership-bg">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=1920&q=80" alt="Background">
+        </div>
+        <div class="membership-inner reveal">
+            <span class="membership-eyebrow">Your Time Is Now</span>
+            <h2 class="membership-title">
+                JUST
+                <em>DO IT.</em>
+                PEAK.
+            </h2>
+            <p class="membership-sub">
+                Stop waiting for the perfect moment. The perfect moment is built — rep by rep, session by session, at
+                IRONPEAK.
+            </p>
+            <div class="membership-cta-btns">
+                <a href="#" class="btn-primary" style="font-size:13px;padding:18px 52px">Forge Your Future →</a>
+                <a href="#" class="btn-ghost" style="font-size:13px;padding:18px 52px">Explore Plans</a>
+            </div>
+            <div class="membership-divider">
+                <div class="membership-divider-line"></div>
+                <span class="membership-divider-icon">✦</span>
+                <div class="membership-divider-line"></div>
+            </div>
+            <div class="membership-pills">
+                <span class="membership-pill">No Lock-In Contract</span>
+                <span class="membership-pill">7-Day Free Trial</span>
+                <span class="membership-pill">Cancel Anytime</span>
+                <span class="membership-pill">Free Induction Session</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-brand-col">
+            <div class="footer-brand">IRONPEAK</div>
+            <div class="footer-tagline">Where elite performance meets unrivalled precision.<br>Forge your peak.</div>
+        </div>
+        <div>
+            <div class="footer-col-title">Training</div>
+            <ul class="footer-links">
+                <li><a href="#">Iron Genesis</a></li>
+                <li><a href="#">Peak Protocol</a></li>
+                <li><a href="#">Apex Force</a></li>
+                <li><a href="#">Group Classes</a></li>
+                <li><a href="#">Recovery</a></li>
+            </ul>
+        </div>
+        <div>
+            <div class="footer-col-title">Company</div>
+            <ul class="footer-links">
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Coaches</a></li>
+                <li><a href="#">Locations</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Press</a></li>
+            </ul>
+        </div>
+        <div>
+            <div class="footer-col-title">Support</div>
+            <ul class="footer-links">
+                <li><a href="#">Membership FAQ</a></li>
+                <li><a href="#">Scheduling</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2026 IRONPEAK. All rights reserved.</span>
+            <div class="footer-socials">
+                <a href="#">IG</a>
+                <a href="#">TT</a>
+                <a href="#">YT</a>
+                <a href="#">X</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // ─── ASSETS & CONFIG ───────────────────────────────────────────────
+        const MAG = { world: 6, portal: 7, curtainL: 14, curtainR: 14 };
+        const easeInOut = t => t < .5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+        const lerp = (a, b, t) => a + (b - a) * t;
+        const clamp = (v, mn, mx) => Math.max(mn, Math.min(mx, v));
+
+        // ─── CUSTOM CURSOR ──────────────────────────────────────────────────
+        const cur = document.getElementById('cur');
+        const ring = document.getElementById('cur-ring');
+        let mx = 0, my = 0, rx = 0, ry = 0;
+        document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.style.left = mx + 'px'; cur.style.top = my + 'px' });
+        (function animRing() { rx += (mx - rx) * .1; ry += (my - ry) * .1; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(animRing) })();
+        document.querySelectorAll('a,button').forEach(el => {
+            el.addEventListener('mouseenter', () => { cur.style.width = '16px'; cur.style.height = '16px'; ring.style.width = '48px'; ring.style.height = '48px' });
+            el.addEventListener('mouseleave', () => { cur.style.width = '8px'; cur.style.height = '8px'; ring.style.width = '32px'; ring.style.height = '32px' });
+        });
+
+        // ─── ELEMENTS ──────────────────────────────────────────────────────
+        const layerWorld = document.getElementById('layer-world');
+        const layerPortal = document.getElementById('layer-portal');
+        const layerCurtL = document.getElementById('layer-curtain-l');
+        const layerCurtR = document.getElementById('layer-curtain-r');
+        const scene1 = document.getElementById('scene1');
+        const scene2 = document.getElementById('scene2');
+        const heroText = document.getElementById('hero-text');
+        const heroCards = document.getElementById('hero-cards');
+        const tabletCards = document.getElementById('tablet-cards');
+
+        // ─── MOUSE PARALLAX STATE ──────────────────────────────────────────
+        let targetRX = 0, targetRY = 0;
+        let smoothRX = 0, smoothRY = 0;
+        document.addEventListener('mousemove', e => {
+            targetRX = (e.clientX / window.innerWidth - .5) * 2;
+            targetRY = (e.clientY / window.innerHeight - .5) * 2;
+        });
+
+        // ─── SCROLL STATE ──────────────────────────────────────────────────
+        let scrollProg = 0;
+
+        // ─── ENTRANCE ANIMATION ────────────────────────────────────────────
+        let entryDone = false;
+        layerCurtL.style.transform = 'translateX(-62%) translateZ(0)';
+        layerCurtR.style.transform = 'translateX(62%) translateZ(0)';
+        layerCurtL.style.transition = 'transform 1.8s cubic-bezier(.4,0,.2,1)';
+        layerCurtR.style.transition = 'transform 1.8s cubic-bezier(.4,0,.2,1)';
+
+        setTimeout(() => {
+            layerCurtL.style.transform = 'translateX(0) translateZ(0)';
+            layerCurtR.style.transform = 'translateX(0) translateZ(0)';
+        }, 100);
+
+        setTimeout(() => {
+            [heroText, heroCards, tabletCards].forEach(el => {
+                if (el) { el.style.opacity = '1'; el.style.transform = 'translateY(0)' }
+            });
+            scene1.classList.add('ui-visible');
+        }, 600);
+
+        setTimeout(() => {
+            layerCurtL.style.transition = '';
+            layerCurtR.style.transition = '';
+            [heroText, heroCards, tabletCards].forEach(el => {
+                if (el) el.classList.remove('has-entry-transition');
+            });
+            entryDone = true;
+        }, 2200);
+
+        // ─── MAIN RAF LOOP ─────────────────────────────────────────────────
+        function tick() {
+            requestAnimationFrame(tick);
+            smoothRX = lerp(smoothRX, targetRX, .07);
+            smoothRY = lerp(smoothRY, targetRY, .07);
+            const maxScroll = document.getElementById('scroll-container').offsetHeight - window.innerHeight;
+            scrollProg = clamp(window.scrollY / maxScroll, 0, 1);
+            const eased = easeInOut(scrollProg);
+
+            const worldScale = lerp(1, 1.18, scrollProg);
+            layerWorld.style.transform = `scale(${worldScale}) translate3d(${smoothRX * MAG.world}px,${smoothRY * MAG.world}px,0)`;
+
+            const portalScale = lerp(1, 7.5, scrollProg);
+            const portalOpacity = clamp(1 - (scrollProg - 0.65) / 0.2, 0, 1);
+            layerPortal.style.transformOrigin = '52% 38%';
+            layerPortal.style.transform = `scale(${portalScale}) translate3d(${smoothRX * MAG.portal}px,${smoothRY * MAG.portal}px,0)`;
+            layerPortal.style.opacity = portalOpacity;
+
+            const curtainScrollShift = lerp(0, 150, eased);
+            const curtainScrollScale = lerp(1, 1.3, eased);
+            const totalShiftL = curtainScrollShift;
+            layerCurtL.style.transform = entryDone
+                ? `translateX(calc(-${totalShiftL}% + ${smoothRX * MAG.curtainL}px)) translateY(${smoothRY * MAG.curtainL * .3}px) scale(${curtainScrollScale}) translateZ(0)`
+                : layerCurtL.style.transform;
+            layerCurtR.style.transform = entryDone
+                ? `translateX(calc(${totalShiftL}% + ${smoothRX * MAG.curtainR}px)) translateY(${smoothRY * MAG.curtainR * .3}px) scale(${curtainScrollScale}) translateZ(0)`
+                : layerCurtR.style.transform;
+
+            const s1Opacity = clamp(1 - scrollProg / 0.22, 0, 1);
+            scene1.style.opacity = s1Opacity;
+            if (s1Opacity < .05) { scene1.classList.remove('ui-visible') }
+            else { scene1.classList.add('ui-visible') }
+
+            const s2Opacity = clamp((scrollProg - 0.68) / 0.16, 0, 1);
+            scene2.style.opacity = s2Opacity;
+            if (s2Opacity > .05) { scene2.classList.add('ui-visible') }
+            else { scene2.classList.remove('ui-visible') }
+        }
+        tick();
+
+
+        // ─── SCROLL REVEAL ──────────────────────────────────────────────────
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    // Trigger stat bar + counter if this is a stat cell
+                    const bar = e.target.querySelector('.stat-bar');
+                    if (bar) bar.classList.add('visible'); // same class triggers CSS
+                    const counter = e.target.querySelector('.counter');
+                    if (counter && !counter._counted) {
+                        counter._counted = true;
+                        animateCounter(counter, parseInt(counter.dataset.target));
+                    }
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.reveal, .stat-cell').forEach(el => revealObserver.observe(el));
+
+
+        // ─── COUNTER ANIMATION ──────────────────────────────────────────────
+        function animateCounter(el, target) {
+            const dur = 2000;
+            const start = performance.now();
+            function frame(now) {
+                const t = Math.min((now - start) / dur, 1);
+                const eased = 1 - Math.pow(1 - t, 3);
+                el.textContent = Math.floor(eased * target);
+                if (t < 1) requestAnimationFrame(frame);
+                else el.textContent = target;
+            }
+            requestAnimationFrame(frame);
+        }
+
+
+        // ─── TRAINERS SCROLL NAV ────────────────────────────────────────────
+        const track = document.getElementById('trainers-track');
+        document.getElementById('trainers-next').addEventListener('click', () => {
+            track.scrollBy({ left: 324, behavior: 'smooth' });
+        });
+        document.getElementById('trainers-prev').addEventListener('click', () => {
+            track.scrollBy({ left: -324, behavior: 'smooth' });
+        });
+
+
+        // ─── PRICING TOGGLE ─────────────────────────────────────────────────
+        let pricingMode = 'monthly';
+        function setToggle(mode) {
+            pricingMode = mode;
+            const slider = document.getElementById('toggle-slider');
+            const monthly = document.getElementById('tog-monthly');
+            const annual = document.getElementById('tog-annual');
+            if (mode === 'annual') {
+                slider.classList.remove('left'); slider.classList.add('right');
+                monthly.classList.remove('active'); annual.classList.add('active');
+            } else {
+                slider.classList.remove('right'); slider.classList.add('left');
+                annual.classList.remove('active'); monthly.classList.add('active');
+            }
+            document.querySelectorAll('.price-val').forEach(el => {
+                el.textContent = el.dataset[mode];
+            });
+        }
+
+
+        // ─── MARQUEE BUILDER ────────────────────────────────────────────────
+        const phrases = ['JUST DO IT', 'FORGE YOUR PEAK', 'NO LIMITS', 'IRON NEVER LIES', 'RISE ABOVE', 'PUSH FURTHER'];
+        const marqueeEl = document.getElementById('marquee-inner');
+        let marqueeHTML = '';
+        for (let i = 0; i < 3; i++) {
+            phrases.forEach(p => {
+                marqueeHTML += `<span class="nike-strip-text">${p}</span><span class="nike-strip-sep">✦</span>`;
+            });
+        }
+        // Duplicate for seamless loop
+        marqueeEl.innerHTML = marqueeHTML + marqueeHTML;
+    </script>
+</body>
+
+</html>
